@@ -1,8 +1,8 @@
-# Hospital-analytics-mysql
+# Healthcare Data Intelligence System
 Healthcare Data Analytics project using MySQL - patients, doctors, appointments, billing analysis
 
 
-# Hospital Analytics — MySQL Project
+# Healthcare Data Intelligence System — MySQL Project
 
 A complete Healthcare Data Analytics project built with MySQL.
 
